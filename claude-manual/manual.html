@@ -19,6 +19,7 @@
 <symbol id="i-chk" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="i-ghost" viewBox="0 0 24 24"><path d="M5.5 21V10.5a6.5 6.5 0 0 1 13 0V21l-2.6-2-2.2 2-1.7-2-1.7 2-2.2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="9.5" cy="10.5" r="1.2" fill="currentColor"/><circle cx="14.5" cy="10.5" r="1.2" fill="currentColor"/></symbol>
 <symbol id="i-mag" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 15l5.5 5.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v12M6 12l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 <symbol id="i-bang" viewBox="0 0 24 24"><path d="M12 5.5v8.5M12 18.5v.01" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
 <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h9M8 3.5 12.5 8 8 12.5" fill="none" stroke="#1f3a52" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </defs></svg>
@@ -119,7 +120,7 @@
   <div class="info">
     <div class="note">
       <h3><span class="lbl">上限</span>使える量には上限があります</h3>
-      無料版は、使える量に上限があります。上限に来たら、数時間（約5時間）待つと、また使えます。<br><small>※ 週ごとの上限もあります。</small>
+      無料版は、上限に来たら、数時間（約5時間）待つと、また使えます。<br><small>※ 週ごとの上限もあります。調べものや、PDF・エクセル作りは、使える量を多く使います。</small>
     </div>
     <div class="note">
       <h3><span class="lbl">コツ</span>話題が変わったら新しいチャット</h3>
@@ -182,25 +183,38 @@
     </div>
 
     <div class="row">
-      <div class="who"><span class="n">7</span><span class="ttl">献立を<br>考える</span></div>
-      <div class="bubble"><p>冷蔵庫に<mark>〇〇</mark>と<mark>〇〇</mark>があります。これで作れる夕ごはんを3つ教えてください。作り方は簡単にお願いします。</p><span class="tag">冷蔵庫の<br>写真もOK</span></div>
-    </div>
-
-    <div class="row">
-      <div class="who"><span class="n">8</span><span class="ttl">写真を見て<br>答えてもらう</span></div>
-      <div class="bubble"><p>この写真に写っている<mark>〇〇</mark>は何ですか？ 使い方を、順番に教えてください。</p><span class="tag">写真添付</span></div>
-    </div>
-
-    <div class="row">
-      <div class="who"><span class="n">9</span><span class="ttl">お出かけ<br>計画を作る</span></div>
-      <div class="bubble"><p><mark>〇</mark>月<mark>〇</mark>日に、<mark>〇〇</mark>へ日帰りで出かけます。大人<mark>〇</mark>人、予算は<mark>〇</mark>円です。時間ごとの1日の予定を作ってください。</p><span class="tag">行き先と<br>人数を書く</span></div>
-    </div>
-
-    <div class="row">
-      <div class="who"><span class="n">10</span><span class="ttl">上手に断る</span></div>
+      <div class="who"><span class="n">7</span><span class="ttl">上手に断る</span></div>
       <div class="bubble"><p><mark>〇〇</mark>さんからの<mark>〇〇</mark>のお誘いを、相手が嫌な気持ちにならないように、ていねいに断る文章を作ってください。</p><span class="tag">相手との<br>関係を書く</span></div>
     </div>
 
+    <div class="row">
+      <div class="who"><span class="n">8</span><span class="ttl">調べて<br>資料にする</span></div>
+      <div class="bubble"><p><mark>〇〇</mark>について、ネットで調べてください。わかりやすくまとめて、A4で2枚くらいの<b>PDF</b>の資料にしてください。</p><span class="tag">調べて<br>PDFにする</span></div>
+    </div>
+
+  </div>
+
+  <div class="dl">
+    <h3><span class="lbl">8のつづき</span>できたPDFの受け取り方（画面はイメージ図です）</h3>
+    <div class="dl-body">
+      <div class="crop dl-mock">
+        <div class="m" style="left:14px;top:10px;width:230px;height:8px;border-radius:4px;background:#e1ddd0"></div>
+        <div class="m" style="left:14px;top:25px;width:170px;height:8px;border-radius:4px;background:#e1ddd0"></div>
+        <div class="m dl-card" style="left:12px;top:46px;width:302px;height:46px">
+          <span class="dl-ic">PDF</span>
+          <span class="dl-nm"><b>まとめ資料</b><small>PDF</small></span>
+          <span class="dl-btn"><svg><use href="#i-down"/></svg>ダウンロード</span>
+        </div>
+        <div class="pin" style="left:3px;top:35px">1</div>
+        <div class="pin" style="left:288px;top:32px">2</div>
+      </div>
+      <div class="dl-steps">
+        <div class="s"><span class="n">1</span>答えの中に、PDFのカードが出ます</div>
+        <div class="s"><span class="n">2</span>「ダウンロード」を押します</div>
+        <div class="s"><span class="n">3</span>「ダウンロード」フォルダに入ります</div>
+        <p class="dl-note">※「PDFの資料に」と書くのがコツです。</p>
+      </div>
+    </div>
   </div>
 
   <div class="again">

@@ -45,3 +45,20 @@
   border-radius: 16px 16px 4px 16px; padding: 2px 14px; white-space: nowrap; color: var(--ink);
 }
 #p2 .again .note-s { flex-basis: 100%; font-size: 14px; color: var(--sub); line-height: 1.5; }
+
+/* できたPDFの受け取り方 */
+#p2 .dl { margin-top: 12px; background: #fff; border: 2px solid var(--ink); border-radius: 12px; padding: 8px 14px 10px; }
+#p2 .dl h3 { display: flex; align-items: center; gap: 8px; font-size: 15.5px; line-height: 1.4; color: var(--ink); margin-bottom: 7px; }
+#p2 .dl-body { display: flex; align-items: center; gap: 18px; }
+#p2 .dl-mock { flex: none; width: 330px; height: 100px; border-radius: 10px; }
+#p2 .dl-card { display: flex; align-items: center; gap: 9px; padding: 0 7px; background: #fff; border: 1.5px solid var(--m-line); border-radius: 12px; }
+#p2 .dl-ic { flex: none; width: 32px; height: 32px; border-radius: 7px; background: var(--m-orange); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+#p2 .dl-nm { flex: 1; line-height: 1.25; }
+#p2 .dl-nm b { display: block; font-size: 13.5px; }
+#p2 .dl-nm small { display: block; font-size: 12px; color: var(--m-sub); }
+#p2 .dl-btn { flex: none; display: flex; align-items: center; gap: 4px; height: 28px; padding: 0 9px 0 7px; border: 1.5px solid var(--m-line); border-radius: 8px; font-size: 13px; font-weight: 700; background: #fff; }
+#p2 .dl-btn svg { width: 14px; height: 14px; }
+#p2 .dl-steps { flex: 1; }
+#p2 .dl-steps .s { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; line-height: 1.4; color: var(--ink); margin-bottom: 4px; }
+#p2 .dl-steps .n { width: 22px; height: 22px; font-size: 12.5px; }
+#p2 .dl-note { font-size: 13px; line-height: 1.5; color: var(--sub); margin-top: 4px; word-break: auto-phrase; line-break: strict; }
