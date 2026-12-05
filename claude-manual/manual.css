@@ -1,0 +1,76 @@
+/* Claude かんたんマニュアル 共通スタイル（A4たて・印刷用） */
+@font-face { font-family: "ZenMaru"; src: url("fonts/ZenMaruGothic-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "ZenMaru"; src: url("fonts/ZenMaruGothic-Medium.ttf");  font-weight: 500; }
+@font-face { font-family: "ZenMaru"; src: url("fonts/ZenMaruGothic-Bold.ttf");    font-weight: 700; }
+
+:root {
+  --ink: #2b2622;
+  --sub: #6b625a;
+  --accent: #c4592f;
+  --accent-soft: #fdeee6;
+  --line: #e3d8cc;
+  --hint: #e2f3ef;
+  --hint-ink: #145e52;
+  --mark: #ffe28a;
+}
+
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; }
+body {
+  font-family: "ZenMaru", "IPAPGothic", sans-serif;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.65;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ---------- ページの土台 ---------- */
+.page {
+  width: 210mm; height: 297mm;
+  padding: 11mm 12mm 9mm;
+  position: relative; overflow: hidden;
+  display: flex; flex-direction: column;
+  break-after: page;
+}
+.page:last-child { break-after: auto; }
+
+.p-head {
+  display: flex; align-items: center; gap: 12px;
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 8px; margin-bottom: 10px;
+}
+.p-no {
+  background: var(--accent); color: #fff; font-weight: 700; font-size: 14px;
+  border-radius: 999px; padding: 1px 13px; white-space: nowrap;
+}
+.p-title { font-size: 23px; font-weight: 700; line-height: 1.3; }
+.p-lead  { font-size: 14px; color: var(--sub); margin-bottom: 8px; }
+
+.p-foot {
+  margin-top: auto;
+  display: flex; justify-content: space-between; align-items: flex-end;
+  border-top: 1px solid var(--line); padding-top: 5px;
+  font-size: 13px; color: var(--sub); line-height: 1.4;
+}
+
+mark {
+  background: linear-gradient(transparent 12%, var(--mark) 12%);
+  color: inherit; font-weight: 700; padding: 0 1px;
+}
+
+/* ---------- 矢印でつなぐ手順 ---------- */
+.steps { display: flex; align-items: stretch; margin-bottom: 14px; }
+.step {
+  flex: 1; display: flex; align-items: center; gap: 8px;
+  background: var(--accent-soft); border-radius: 10px;
+  padding: 9px 11px; font-size: 14.5px; font-weight: 500; line-height: 1.45;
+}
+.n {
+  flex: none; width: 22px; height: 22px; border-radius: 50%;
+  background: var(--accent); color: #fff; font-weight: 700; font-size: 13px;
+  display: inline-flex; align-items: center; justify-content: center; line-height: 1;
+}
+.arrow { flex: none; width: 24px; display: flex; align-items: center; justify-content: center; }
+.arrow svg { width: 16px; height: 16px; }
