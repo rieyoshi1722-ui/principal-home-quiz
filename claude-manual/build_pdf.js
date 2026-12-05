@@ -13,9 +13,12 @@ const path = require('path');
   // はみ出しチェック: ページの中身が枠より大きくないか、文字が枠の外に出ていないか
   const problems = await page.evaluate(() => {
     const out = [];
-    document.querySelectorAll('.page').forEach((pg, i) => {
+    document.querySelectorAll('.page').forEach((page, i) => {
+      const pg = page.querySelector('.sheet') || page;   // 水色のシートの枠で調べる
       const pr = pg.getBoundingClientRect();
       if (pg.scrollHeight > pg.clientHeight + 1) out.push(`page${i + 1}: 中身が${pg.scrollHeight - pg.clientHeight}pxはみ出し`);
+      const last = pg.querySelector('.p-foot');
+      if (last) out.push(`page${i + 1}: いちばん下の文字から枠の下まで ${Math.round(pr.bottom - last.getBoundingClientRect().bottom)}px`);
       pg.querySelectorAll('*').forEach((el) => {
         const r = el.getBoundingClientRect();
         if (!r.width || !r.height) return;
