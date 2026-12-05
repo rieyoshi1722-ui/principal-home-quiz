@@ -1,0 +1,36 @@
+/* 1枚目：画面の使い方 */
+#p1 .stage { width: 688px; height: 776px; flex: none; }
+
+/* 拡大の吹き出し */
+#p1 .zoom {
+  z-index: 3; left: 340px; top: 436px; width: 348px; height: 284px;
+  background: var(--m-bg); border: 3px solid var(--ink); border-radius: 18px; box-shadow: 4px 4px 0 var(--ink);
+}
+#p1 .ztab {
+  z-index: 7; left: 356px; top: 421px; background: var(--ink); color: #fff;
+  border-radius: 15px; padding: 2px 13px 2px 5px; font-size: 13.5px; font-weight: 700; line-height: 1.7;
+  display: flex; align-items: center; gap: 7px; white-space: nowrap;
+}
+#p1 .ztab .n { width: 22px; height: 22px; border: 2px solid #fff; }
+#p1 .ztab svg { width: 15px; height: 15px; }
+#p1 .zring { z-index: 5; border: 2.5px solid var(--m-orange); border-radius: 9px; }
+
+/* ふきだし（頭脳の選び方） */
+#p1 .say {
+  z-index: 5; left: 0; width: 322px; height: 48px; background: #fff; border: 2px solid var(--ink); border-radius: 12px;
+  padding: 0 12px; display: flex; align-items: center; font-size: 14px; font-weight: 700; line-height: 1.35; color: var(--ink);
+}
+#p1 .say::before, #p1 .say::after { content: ""; position: absolute; border-style: solid; border-color: transparent; }
+#p1 .say::before { right: -14px; top: calc(50% - 9px); border-width: 9px 0 9px 14px; border-left-color: var(--ink); }
+#p1 .say::after  { right: -10.5px; top: calc(50% - 7px); border-width: 7px 0 7px 12px; border-left-color: #fff; }
+#p1 .say em { font-style: normal; background: linear-gradient(transparent 68%, #bfe0f3 68%); padding: 0 2px; }
+#p1 .say small { font-size: 12.5px; font-weight: 500; color: var(--sub); }
+#p1 .cap { z-index: 5; left: 0; width: 322px; top: 638px; font-size: 13.5px; line-height: 1.6; color: var(--text); }
+
+/* 操作の順番（矢印でつなぐ） */
+#p1 .flow { z-index: 5; left: 0; top: 736px; width: 688px; }
+
+/* したの2つのボックス */
+#p1 .info { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+#p1 .info .note { padding: 10px 15px 12px; font-size: 14.5px; line-height: 1.7; word-break: auto-phrase; line-break: strict; }
+#p1 .info .note b { white-space: nowrap; }

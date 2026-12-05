@@ -70,3 +70,17 @@ mark {
 }
 .arrow { flex: none; display: inline-flex; }
 .arrow svg { width: 16px; height: 16px; }
+
+/* ---------- 矢印でつなぐ手順（箱） ---------- */
+.flow { display: flex; align-items: center; gap: 8px; }
+.flow .st {
+  flex: 1; background: #fff; border: 2px solid var(--ink); border-radius: 10px; padding: 5px 10px;
+  display: flex; align-items: center; gap: 8px; color: var(--ink);
+  font-size: 14px; font-weight: 700; line-height: 1.4;
+}
+
+/* ---------- 説明の箱と青いラベル ---------- */
+.note { background: #fff; border: 2px solid var(--ink); border-radius: 12px; padding: 9px 14px; font-size: 14px; line-height: 1.6; }
+.note h3 { font-size: 15.5px; line-height: 1.4; color: var(--ink); margin-bottom: 3px; display: flex; align-items: center; gap: 8px; }
+.note small { font-size: 13px; color: var(--sub); }
+.lbl { background: var(--tag); color: #fff; font-size: 13px; font-weight: 700; border-radius: 6px; padding: 0 8px; line-height: 1.6; white-space: nowrap; }

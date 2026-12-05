@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Claude かんたんマニュアル（パソコン版）</title>
+<link rel="stylesheet" href="manual.css">
+<link rel="stylesheet" href="mock.css">
+<link rel="stylesheet" href="p1.css">
+<link rel="stylesheet" href="p2.css">
+<link rel="stylesheet" href="p3.css">
+</head>
+<body>
+
+<!-- 画面のイラストで使う小さな絵 -->
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V6M6 11.5l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-chk" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-ghost" viewBox="0 0 24 24"><path d="M5.5 21V10.5a6.5 6.5 0 0 1 13 0V21l-2.6-2-2.2 2-1.7-2-1.7 2-2.2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="9.5" cy="10.5" r="1.2" fill="currentColor"/><circle cx="14.5" cy="10.5" r="1.2" fill="currentColor"/></symbol>
+<symbol id="i-mag" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15 15l5.5 5.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+<symbol id="i-bang" viewBox="0 0 24 24"><path d="M12 5.5v8.5M12 18.5v.01" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h9M8 3.5 12.5 8 8 12.5" fill="none" stroke="#1f3a52" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<!-- ============ 1枚目：画面の使い方 ============ -->
+<section class="page" id="p1">
+ <div class="sheet">
+
+  <div class="p-head">
+    <span class="p-no">1枚目</span>
+    <h1 class="p-title">画面の使い方</h1>
+    <span class="p-sub">パソコンで使うときの見かた（画面はイメージ図です）</span>
+  </div>
+
+  <div class="stage">
+    <!-- 画面の枠 -->
+    <div class="win" style="left:0;top:0;width:688px;height:400px"><div class="bar"><i></i><i></i><i></i><span class="url">claude.ai</span></div><div class="sidebg"></div></div>
+
+    <!-- サイド画面 -->
+    <div class="m m-word" style="left:18px;top:40px">Claude</div>
+    <div class="m m-new" style="left:12px;top:76px"><span class="m-plus-o"><svg style="color:#fff"><use href="#i-plus"/></svg></span>新しいチャット</div>
+    <div class="m m-hd" style="left:18px;top:124px">チャット</div>
+    <div class="m m-row hov" style="left:8px;top:144px">来月のシフト表</div>
+    <div class="m m-row" style="left:8px;top:174px">お客様へのメール</div>
+    <div class="m m-row" style="left:8px;top:204px">資料のまとめ</div>
+    <div class="m m-row" style="left:8px;top:234px">出勤簿の合計</div>
+    <div class="m m-acct" style="left:2px;top:352px"><span class="av">あ</span><span><b>あなたの名前</b><small>無料プラン</small></span></div>
+
+    <!-- 画面の右上と中央 -->
+    <div class="m m-round" style="left:640px;top:36px"><svg style="color:var(--m-text)"><use href="#i-ghost"/></svg></div>
+    <div class="m m-greet" style="left:230px;top:92px;width:450px">こんにちは</div>
+    <div class="m m-inbox" style="left:200px;top:232px;width:460px;height:84px">
+      <div class="m-ph" style="left:18px;top:14px">今日は何をお手伝いしましょうか？</div>
+      <div class="m-btn" style="left:14px;top:46px"><svg style="color:var(--m-text)"><use href="#i-plus"/></svg></div>
+      <div class="m-model" style="right:60px;top:51px">Sonnet 5.5<svg><use href="#i-chev"/></svg></div>
+      <div class="m-send" style="right:14px;top:44px"><svg style="color:#fff"><use href="#i-up"/></svg></div>
+    </div>
+
+    <!-- 拡大の吹き出し（頭脳のメニュー） -->
+    <div class="zoom"></div>
+    <div class="ztab"><span class="n">5</span><svg><use href="#i-mag"/></svg>拡大：頭脳（モデル）のメニュー</div>
+    <div class="m m-menu" style="left:360px;top:466px;width:308px;height:170px;z-index:4">
+      <div class="m-opt sel"><div><b>Sonnet 5.5</b><small>日ごろの作業に</small></div><svg class="chk" style="color:var(--m-orange)"><use href="#i-chk"/></svg></div>
+      <div class="m-opt"><div><b>Haiku 5.5</b><small>すばやく答える</small></div></div>
+      <div class="m-opt off"><div><b>Opus 5.5</b><small>じっくり考える</small></div><span class="m-pill">有料版のみ</span></div>
+    </div>
+    <div class="m m-inbox" style="left:360px;top:650px;width:308px;height:52px;z-index:4">
+      <div class="m-btn" style="left:12px;top:12px"><svg style="color:var(--m-text)"><use href="#i-plus"/></svg></div>
+      <div class="m-model" style="right:58px;top:16px">Sonnet 5.5<svg><use href="#i-chev"/></svg></div>
+      <div class="m-send" style="right:12px;top:11px"><svg style="color:#fff"><use href="#i-up"/></svg></div>
+    </div>
+    <div class="zring" style="left:521px;top:658px;width:97px;height:36px"></div>
+
+    <!-- 頭脳の選び方 -->
+    <div class="say" style="top:473px">迷ったら&nbsp;<em>Sonnet</em>（ソネット）</div>
+    <div class="say" style="top:527px">サッと聞くなら&nbsp;<em>Haiku</em>（ハイク）</div>
+    <div class="say" style="top:581px"><em>Opus</em>（オーパス）は&nbsp;<b>有料版のみ</b></div>
+    <div class="cap">※ 無料版で選べるのは、Sonnet と Haiku です。<br>表示は少しちがうことがあります。</div>
+
+    <!-- 拡大の線と、番号・説明 -->
+    <svg class="over" width="688" height="776" viewBox="0 0 688 776">
+      <polygon points="498,314 658,314 688,436 340,436" fill="rgba(255,255,255,.55)" stroke="#1f3a52" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round"/>
+      <rect x="498" y="276" width="160" height="38" rx="10" fill="none" stroke="#1f3a52" stroke-width="2.5" stroke-dasharray="6 4"/>
+      <g stroke="#1f3a52" stroke-width="2" stroke-linecap="round">
+        <line x1="171" y1="76" x2="196" y2="76"/>
+        <line x1="164" y1="152" x2="196" y2="146"/>
+        <line x1="222" y1="225" x2="250" y2="216"/>
+        <line x1="508" y1="275" x2="508" y2="218"/>
+        <line x1="204" y1="303" x2="204" y2="330"/>
+        <line x1="613" y1="52" x2="602" y2="56"/>
+      </g>
+    </svg>
+
+    <div class="pin" style="left:145px;top:63px">1</div>
+    <div class="pin" style="left:139px;top:143px">2</div>
+    <div class="pin" style="left:201px;top:219px">3</div>
+    <div class="pin" style="left:191px;top:277px">4</div>
+    <div class="pin" style="left:495px;top:275px">5</div>
+    <div class="pin" style="left:612px;top:39px">6</div>
+
+    <div class="lab" style="left:196px;top:52px">ここを押すと<br>新しいチャット</div>
+    <div class="lab" style="left:196px;top:118px">ここを押すと<br>前の相談の続き</div>
+    <div class="lab" style="left:244px;top:172px">ここに質問を書いて<br>右の矢印で送る</div>
+    <div class="lab" style="left:490px;top:172px">ここを押すと頭脳<br>（モデル）を切りかえ</div>
+    <div class="lab" style="left:186px;top:330px">ここを押すと<br>写真・PDF・エクセルを送れる</div>
+    <div class="lab" style="left:447px;top:34px">ここを押すと<br>シークレットチャット</div>
+
+    <!-- 操作の順番 -->
+    <div class="flow">
+      <div class="st"><span class="n">1</span>モデル名を押す</div>
+      <span class="arrow"><svg width="16" height="16"><use href="#i-arrow"/></svg></span>
+      <div class="st"><span class="n">2</span>メニューから選ぶ</div>
+      <span class="arrow"><svg width="16" height="16"><use href="#i-arrow"/></svg></span>
+      <div class="st"><span class="n">3</span>そのまま質問する</div>
+    </div>
+  </div>
+
+  <div class="info">
+    <div class="note">
+      <h3><span class="lbl">上限</span>使える量には上限があります</h3>
+      無料版は、使える量に上限があります。上限に来たら、数時間（約5時間）待つと、また使えます。<br><small>※ 週ごとの上限もあります。</small>
+    </div>
+    <div class="note">
+      <h3><span class="lbl">コツ</span>話題が変わったら新しいチャット</h3>
+      同じチャットで長く話すと、上限に早く当たります。話題が変わったら、サイド画面の<b>「新しいチャット」</b>を押しましょう。
+    </div>
+  </div>
+
+  <div class="p-foot"><span>2026年12月時点の情報です。表示は変わることがあります</span><span>1 / 3</span></div>
+ </div>
+</section>
+
+<!-- ============ 2枚目 ============ -->
+<section class="page" id="p2">
+ <div class="sheet">
+
+  <div class="p-head">
+    <span class="p-no">2枚目</span>
+    <h1 class="p-title">プロンプト例</h1>
+    <span class="p-sub">そのままコピーして使える「お願いの文」</span>
+  </div>
+
+  <div class="how">
+    <span class="n">1</span>枠の文をコピー
+    <span class="arrow"><svg viewBox="0 0 16 16"><path d="M3 8h9M8 3.5 12.5 8 8 12.5" fill="none" stroke="#1f3a52" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span class="n">2</span>Claudeの入力欄に貼る
+    <span class="arrow"><svg viewBox="0 0 16 16"><path d="M3 8h9M8 3.5 12.5 8 8 12.5" fill="none" stroke="#1f3a52" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span class="n">3</span><span><mark>黄色い〇〇</mark>を書きかえて送信</span>
+  </div>
+
+  <div class="list">
+
+    <div class="row">
+      <div class="who"><span class="n">1</span><span class="ttl">シフト表<br>を作る</span></div>
+      <div class="bubble"><p>このシフト表と同じ形式で、来月（<mark>〇</mark>月）の分を作ってください。日付と曜日は来月に合わせてください。休みは毎週<mark>〇</mark>曜日と<mark>〇</mark>曜日にしてください。</p><span class="tag">エクセル添付</span></div>
+    </div>
+
+    <div class="row">
+      <div class="who"><span class="n">2</span><span class="ttl">勤務時間の<br>合計を出す</span></div>
+      <div class="bubble"><p>この出勤簿に、1か月の合計勤務時間を出す式を入れてください。休憩時間は引いて、見た目は変えないでください。</p><span class="tag">エクセル添付</span></div>
+    </div>
+
+    <div class="row">
+      <div class="who"><span class="n">3</span><span class="ttl">メールを書く</span></div>
+      <div class="bubble"><p>取引先の<mark>〇〇</mark>さんに、<mark>〇〇</mark>をお願いするメールを書いてください。ていねいな言葉で、短めにお願いします。</p><span class="tag">要点を<br>メモで添える</span></div>
+    </div>
+
+    <div class="row">
+      <div class="who"><span class="n">4</span><span class="ttl">やさしく<br>言いかえる</span></div>
+      <div class="bubble"><p>次の文章を、きつい感じが出ないように、やさしい言葉に言いかえてください。<mark style="white-space:nowrap">〔ここに文章を貼る〕</mark></p><span class="tag">文章を<br>貼りつける</span></div>
+    </div>
+
+    <div class="row">
+      <div class="who"><span class="n">5</span><span class="ttl">資料を3行で<br>まとめる</span></div>
+      <div class="bubble"><p>添付した資料を、3行でまとめてください。むずかしい言葉は、やさしい言葉に言いかえてください。</p><span class="tag">PDF添付</span></div>
+    </div>
+
+    <div class="row">
+      <div class="who"><span class="n">6</span><span class="ttl">くらべて<br>表にする</span></div>
+      <div class="bubble"><p><mark>〇〇</mark>と<mark>〇〇</mark>を、値段・良いところ・気になるところでくらべて、表にしてください。</p><span class="tag">くらべる<br>ものを書く</span></div>
+    </div>
+
+    <div class="row">
+      <div class="who"><span class="n">7</span><span class="ttl">献立を<br>考える</span></div>
+      <div class="bubble"><p>冷蔵庫に<mark>〇〇</mark>と<mark>〇〇</mark>があります。これで作れる夕ごはんを3つ教えてください。作り方は簡単にお願いします。</p><span class="tag">冷蔵庫の<br>写真もOK</span></div>
+    </div>
+
+    <div class="row">
+      <div class="who"><span class="n">8</span><span class="ttl">写真を見て<br>答えてもらう</span></div>
+      <div class="bubble"><p>この写真に写っている<mark>〇〇</mark>は何ですか？ 使い方を、順番に教えてください。</p><span class="tag">写真添付</span></div>
+    </div>
+
+    <div class="row">
+      <div class="who"><span class="n">9</span><span class="ttl">お出かけ<br>計画を作る</span></div>
+      <div class="bubble"><p><mark>〇</mark>月<mark>〇</mark>日に、<mark>〇〇</mark>へ日帰りで出かけます。大人<mark>〇</mark>人、予算は<mark>〇</mark>円です。時間ごとの1日の予定を作ってください。</p><span class="tag">行き先と<br>人数を書く</span></div>
+    </div>
+
+    <div class="row">
+      <div class="who"><span class="n">10</span><span class="ttl">上手に断る</span></div>
+      <div class="bubble"><p><mark>〇〇</mark>さんからの<mark>〇〇</mark>のお誘いを、相手が嫌な気持ちにならないように、ていねいに断る文章を作ってください。</p><span class="tag">相手との<br>関係を書く</span></div>
+    </div>
+
+  </div>
+
+  <div class="again">
+    <h3>答えがイマイチなら、続けてこう書けばOK</h3>
+    <span class="chip">もっと短く</span>
+    <span class="chip">箇条書きで</span>
+    <span class="chip">ちがう案を3つ</span>
+    <p class="note-s">同じチャットのまま、つけ足して送るだけで直してくれます。</p>
+  </div>
+
+  <div class="p-foot"><span>2026年12月時点の情報です。表示は変わることがあります</span><span>2 / 3</span></div>
+
+ </div>
+</section>
+
+<!-- ============ 3枚目 ============ -->
+<section class="page" id="p3">
+ <div class="sheet">
+
+  <div class="p-head">
+    <span class="p-no">3枚目</span>
+    <h1 class="p-title">情報を守る安心設定</h1>
+    <span class="p-sub">使う前に、ここだけ確認しましょう</span>
+  </div>
+
+  <!-- A：AIの学習に使わせない設定 -->
+  <h2 class="sec">AIの学習に使わせない設定</h2>
+  <div class="tri">
+    <div class="pu">
+      <div class="crop side" style="height:168px">
+        <div class="m m-menu" style="left:10px;top:12px;width:184px;height:98px;padding:4px">
+          <div class="m-it hov" style="position:static">設定</div>
+          <div class="m-it" style="position:static">ヘルプ</div>
+          <div class="m-it" style="position:static">ログアウト</div>
+        </div>
+        <div class="m m-acct" style="left:0;top:114px;width:204px"><span class="av">あ</span><span><b>あなたの名前</b><small>無料プラン</small></span></div>
+      </div>
+      <div class="pin" style="left:159px;top:20px">2</div>
+      <div class="pin" style="left:165px;top:126px">1</div>
+      <div class="pcap"><div><span class="n">1</span>自分の名前を押す</div><div><span class="n">2</span>「設定」を押す</div></div>
+    </div>
+    <span class="arrow"><svg><use href="#i-arrow"/></svg></span>
+    <div class="pu">
+      <div class="crop" style="height:168px">
+        <div class="m" style="left:16px;top:6px;font-size:16px;font-weight:700">設定</div>
+        <div class="m m-nav" style="left:8px;top:36px">一般</div>
+        <div class="m m-nav" style="left:8px;top:66px">プロフィール</div>
+        <div class="m m-nav sel" style="left:8px;top:96px">プライバシー</div>
+        <div class="m m-nav" style="left:8px;top:126px">メモリ</div>
+      </div>
+      <div class="pin" style="left:165px;top:99px">3</div>
+      <div class="pcap"><div><span class="n">3</span>「プライバシー」を押す</div></div>
+    </div>
+    <span class="arrow"><svg><use href="#i-arrow"/></svg></span>
+    <div class="pu">
+      <div class="ztab"><span class="n">4</span><svg><use href="#i-mag"/></svg>拡大</div>
+      <div class="crop zm" style="height:168px">
+        <div class="m" style="left:14px;top:12px;font-size:14.5px;font-weight:700;white-space:nowrap">Claudeの改善に協力する</div>
+        <div class="m" style="left:14px;top:35px;width:178px;font-size:12.5px;line-height:1.5;color:var(--m-sub)">チャットを、Claudeを良くするために使うことを許可します。</div>
+        <div class="m" style="left:14px;top:82px;display:flex;align-items:center;gap:10px;font-size:13.5px"><span class="m-sw on"></span>いま：オン</div>
+        <div class="m" style="left:14px;top:122px;display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:700"><span class="m-sw" style="outline:2.5px solid var(--m-orange);outline-offset:3px"></span>これにする：オフ</div>
+      </div>
+      <div class="pcap"><div><span class="n">4</span>スイッチをオフにする</div></div>
+    </div>
+  </div>
+  <div class="twin">
+    <div class="note"><span class="lbl ok">オフにすると</span>これからのチャットは、AIの学習に使われません。</div>
+    <div class="note"><span class="lbl red">注意</span>すでに学習に使われた分は、取り消せません。</div>
+  </div>
+
+  <!-- B・C -->
+  <div class="duo">
+    <div class="panel">
+      <h2 class="sec">シークレットチャット</h2>
+      <p class="lead">新しいチャットの右上の、おばけマークを押します。</p>
+      <div class="mini">
+        <div class="crop" style="left:0;width:104px">
+          <div class="m m-round" style="right:9px;top:8px;width:26px;height:26px"><svg style="color:var(--m-text);width:16px;height:16px"><use href="#i-ghost"/></svg></div>
+          <div class="m m-greet" style="left:0;right:0;top:58px;font-size:14px;opacity:.65">こんにちは</div>
+          <div class="m" style="left:9px;right:9px;bottom:9px;height:24px;background:#fff;border:1.5px solid var(--m-line);border-radius:12px"></div>
+        </div>
+        <div class="pin" style="left:42px;top:8px">1</div>
+        <span class="arrow"><svg><use href="#i-arrow"/></svg></span>
+        <div class="crop incog" style="left:140px;width:169px">
+          <div class="pill">シークレットチャット</div>
+          <div class="x">×</div>
+          <div class="m m-greet" style="left:0;right:0;top:58px;font-size:14px;opacity:.65">こんにちは</div>
+          <div class="m" style="left:9px;right:9px;bottom:9px;height:24px;background:#fff;border:1.5px solid var(--m-line);border-radius:12px"></div>
+        </div>
+      </div>
+      <ul class="ck">
+        <li><svg class="ic ok"><use href="#i-chk"/></svg>記録に残らない</li>
+        <li><svg class="ic ok"><use href="#i-chk"/></svg>メモリにも残らない</li>
+        <li><svg class="ic ok"><use href="#i-chk"/></svg>AIの学習に使われない</li>
+        <li><svg class="ic ng"><use href="#i-bang"/></svg>閉じると、もう見返せない</li>
+      </ul>
+    </div>
+
+    <div class="panel">
+      <h2 class="sec">メモリ</h2>
+      <p class="lead">Claudeが、あなたのことを覚える機能です。無料版でも、最初からオンです。</p>
+      <div class="sub"><span class="lbl">そのチャットだけ止める</span></div>
+      <div class="popwrap">
+        <div class="crop">
+          <div class="m m-it" style="left:6px;top:6px;width:154px;font-size:13px;height:28px;line-height:28px">ファイルや写真を追加</div>
+          <div class="m m-it hov" style="left:6px;top:40px;width:154px;font-size:13px;height:30px;line-height:30px;display:flex;align-items:center;justify-content:space-between;padding-right:8px">メモリ<span class="m-sw" style="width:38px;height:22px;border-radius:11px;outline:2.5px solid var(--m-orange);outline-offset:2px"></span></div>
+        </div>
+        <p>書く前に「＋」を押して、「メモリ」をオフ。<small class="s">※ 書き始めたあとは変えられません</small></p>
+      </div>
+      <div class="sub"><span class="lbl">ぜんぶ止める</span></div>
+      <div class="mf">
+        <span class="c">名前</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span>
+        <span class="c">設定</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span>
+        <span class="c">「メモリ」</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span>
+        <span class="c">スイッチをオフ</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span>
+        <span class="c go">「一時停止」</span>
+      </div>
+      <div class="warn"><span class="lbl red">注意</span><span>「リセット」は、覚えたことが全部消えます（元に戻せません）。</span></div>
+    </div>
+  </div>
+
+  <!-- D：入れないもの -->
+  <div class="panel ngbox">
+    <div class="ngwrap">
+      <div class="ngl">
+        <h2 class="sec">入れないでください</h2>
+        <div class="ngrow"><span>パスワード</span><span>カード番号</span><span>マイナンバー</span><span>ほかの人・お客さんの個人情報</span><span>社外秘の資料</span></div>
+      </div>
+      <div class="ngr">
+        <div class="sub" style="margin-top:0">使うときは、名前を置きかえます</div>
+        <div class="swap"><span class="pair"><span class="b">田中さま</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span><span class="b to">Aさん</span></span></div>
+        <div class="swap"><span class="pair"><span class="b">△△工務店</span><span class="arrow"><svg><use href="#i-arrow"/></svg></span><span class="b to">〇〇社</span></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="last">
+    <div class="note">
+      <div class="r"><span class="lbl">削除</span><span>いらないチャットは「…」→「削除」。削除したチャットは、学習に使われません。</span></div>
+      <div class="r"><span class="lbl red">会社</span><span>会社で使うときは、会社のルールを先に確認してください。</span></div>
+    </div>
+  </div>
+
+  <div class="p-foot"><span>2026年12月時点の情報です。表示は変わることがあります</span><span>3 / 3</span></div>
+ </div>
+</section>
+
+</body>
+</html>

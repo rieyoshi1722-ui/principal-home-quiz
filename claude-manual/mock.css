@@ -1,0 +1,107 @@
+/* 画面のイラスト部品（Claudeのパソコン画面を、公式ヘルプの説明に合わせて描いたもの）
+   すべて .stage の中で position:absolute で置く */
+@font-face { font-family: "ShipporiMincho"; src: url("fonts/ShipporiMincho-Medium-subset.ttf"); font-weight: 500; }
+
+:root {
+  --m-bg: #faf9f5;
+  --m-side: #f0eee6;
+  --m-hover: #e5e1d4;
+  --m-line: #d6d1c2;
+  --m-text: #3d3929;
+  --m-sub: #8a8573;
+  --m-orange: #c96442;
+}
+
+.stage { position: relative; }
+.stage .abs, .stage > * { position: absolute; }
+.stage > svg.over { z-index: 4; pointer-events: none; left: 0; top: 0; }
+
+/* ブラウザの枠 */
+.win {
+  z-index: 1; background: var(--m-bg); border: 2px solid var(--ink); border-radius: 12px;
+  box-shadow: 4px 4px 0 var(--ink); overflow: hidden;
+}
+.win .bar {
+  height: 26px; background: #e7e4d9; border-bottom: 1.5px solid var(--m-line);
+  display: flex; align-items: center; gap: 6px; padding: 0 11px;
+}
+.win .bar i { width: 9px; height: 9px; border-radius: 50%; background: #c6c1b0; display: block; }
+.win .bar .url {
+  margin-left: 14px; width: 190px; height: 16px; border-radius: 8px; background: var(--m-bg);
+  font-size: 12px; line-height: 16px; text-align: center; color: var(--m-sub);
+}
+.win .sidebg { position: absolute; left: 0; top: 26px; bottom: 0; width: 170px; background: var(--m-side); border-right: 1.5px solid var(--m-line); }
+
+/* サイド画面 */
+.m { z-index: 2; color: var(--m-text); font-family: "ZenMaru", sans-serif; }
+.m-word { font-family: "ShipporiMincho", "DejaVu Serif", serif; font-weight: 500; font-size: 22px; line-height: 1; }
+.m-new {
+  width: 146px; height: 34px; border: 1.5px solid var(--m-line); border-radius: 10px; background: #fff;
+  display: flex; align-items: center; gap: 8px; padding-left: 8px; font-size: 13.5px; font-weight: 700;
+}
+.m-plus-o { width: 20px; height: 20px; border-radius: 50%; background: var(--m-orange); display: inline-flex; align-items: center; justify-content: center; }
+.m-plus-o svg { width: 12px; height: 12px; }
+.m-hd { font-size: 12px; color: var(--m-sub); }
+.m-row { width: 154px; height: 28px; border-radius: 8px; padding-left: 10px; font-size: 13px; line-height: 28px; white-space: nowrap; }
+.m-row.hov { background: var(--m-hover); }
+.m-acct { width: 170px; height: 46px; border-top: 1.5px solid var(--m-line); display: flex; align-items: center; gap: 8px; padding-left: 12px; }
+.m-acct .av { width: 26px; height: 26px; border-radius: 50%; background: var(--m-text); color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.m-acct b { display: block; font-size: 12.5px; line-height: 1.25; }
+.m-acct small { display: block; font-size: 12px; color: var(--m-sub); line-height: 1.25; }
+
+/* 右上の丸ボタン（おばけ） */
+.m-round {
+  width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid var(--m-line); background: #fff;
+  display: flex; align-items: center; justify-content: center;
+}
+.m-round svg { width: 18px; height: 18px; }
+
+.m-greet { font-family: "ShipporiMincho", "DejaVu Serif", serif; font-weight: 500; font-size: 30px; line-height: 1.4; text-align: center; }
+
+/* 入力欄 */
+.m-inbox { background: #fff; border: 1.5px solid var(--m-line); border-radius: 18px; box-shadow: 0 2px 8px rgba(61, 57, 41, .07); }
+.m-inbox > * { position: absolute; }
+.m-ph { font-size: 15px; color: var(--m-sub); white-space: nowrap; }
+.m-btn { width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--m-line); display: flex; align-items: center; justify-content: center; }
+.m-btn svg { width: 14px; height: 14px; }
+.m-model { font-size: 13px; color: #5b5646; white-space: nowrap; display: flex; align-items: center; gap: 3px; }
+.m-model svg { width: 12px; height: 12px; }
+.m-send { width: 28px; height: 28px; border-radius: 8px; background: var(--m-orange); display: flex; align-items: center; justify-content: center; }
+.m-send svg { width: 15px; height: 15px; }
+
+/* 拡大して見せるメニュー */
+.m-menu { background: #fff; border: 1.5px solid var(--m-line); border-radius: 14px; box-shadow: 0 4px 14px rgba(61, 57, 41, .12); padding: 4px; }
+.m-opt { height: 54px; border-radius: 10px; padding: 0 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.m-opt.sel { background: #f3f1ea; }
+.m-opt.off { opacity: .55; }
+.m-opt b { display: block; font-size: 16px; line-height: 1.3; }
+.m-opt small { display: block; font-size: 12px; color: var(--m-sub); line-height: 1.3; }
+.m-opt .chk { width: 20px; height: 20px; flex: none; }
+.m-pill { flex: none; background: #e6e2d3; border-radius: 10px; padding: 1px 9px; font-size: 12.5px; font-weight: 700; white-space: nowrap; }
+
+/* 赤い番号の目印（pin）と、「ここを押すと…」のふきだし（lab） */
+.pin {
+  z-index: 6; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #fff;
+  border: 2.5px solid #fff; box-shadow: 0 0 0 1.5px var(--ink);
+  font-size: 13px; font-weight: 700; line-height: 1;
+  display: flex; align-items: center; justify-content: center; font-family: "ZenMaru", sans-serif;
+}
+.lab {
+  z-index: 6; background: #fff; border: 2px solid var(--ink); border-radius: 10px;
+  padding: 3px 10px; font-size: 13.5px; font-weight: 700; line-height: 1.5; color: var(--ink);
+  white-space: nowrap; font-family: "ZenMaru", sans-serif;
+}
+
+/* ---------- 3枚目で使う、画面の一部分（crop） ---------- */
+.crop { position: relative; border: 2px solid var(--ink); border-radius: 12px; box-shadow: 3px 3px 0 var(--ink); overflow: hidden; background: var(--m-bg); }
+.crop > * { position: absolute; }
+.crop.side { background: var(--m-side); }
+.m-it { height: 30px; border-radius: 8px; padding-left: 10px; font-size: 14px; line-height: 30px; white-space: nowrap; }
+.m-it.hov { background: var(--m-hover); }
+.m-nav { height: 32px; border-radius: 8px; padding-left: 12px; font-size: 14px; line-height: 32px; width: 190px; white-space: nowrap; }
+.m-nav.sel { background: var(--m-hover); font-weight: 700; }
+.m-sw { width: 50px; height: 28px; border-radius: 14px; background: #c9c4b4; }
+.m-sw::after { content: ""; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.25); }
+.m-sw.on { background: #3f7fc4; }
+.m-sw.on::after { left: 25px; }
+.m-sw { position: relative; flex: none; }

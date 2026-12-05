@@ -1,0 +1,71 @@
+/* 3枚目：情報を守る安心設定 */
+#p3 .sec { display: flex; align-items: center; gap: 8px; font-size: 17px; line-height: 1.4; color: var(--ink); margin-bottom: 7px; }
+#p3 .sec::before { content: ""; width: 11px; height: 11px; background: var(--accent); border-radius: 3px; flex: none; }
+
+/* ---- A: 学習に使わせない設定（3つの小さな画面を矢印でつなぐ） ---- */
+#p3 .tri { display: flex; align-items: flex-start; gap: 0; margin-top: 12px; }
+#p3 .pu { position: relative; width: 208px; flex: none; }
+#p3 .tri .arrow { width: 32px; margin-top: 74px; justify-content: center; }
+#p3 .tri .arrow svg { width: 18px; height: 18px; }
+#p3 .tri .crop { width: 208px; }
+#p3 .tri .crop.zm { border-width: 3px; border-radius: 18px; box-shadow: 4px 4px 0 var(--ink); }
+#p3 .ztab { position: absolute; z-index: 7; left: 12px; top: -13px; background: var(--ink); color: #fff; border-radius: 15px; padding: 2px 13px 2px 5px; font-size: 13.5px; font-weight: 700; line-height: 1.7; display: flex; align-items: center; gap: 7px; white-space: nowrap; }
+#p3 .ztab .n { width: 22px; height: 22px; border: 2px solid #fff; }
+#p3 .ztab svg { width: 15px; height: 15px; }
+#p3 .pcap { margin-top: 9px; font-size: 14px; font-weight: 700; line-height: 1.45; color: var(--ink); }
+#p3 .pcap div { display: flex; align-items: center; gap: 7px; margin-bottom: 3px; }
+#p3 .pcap .n { width: 22px; height: 22px; font-size: 12.5px; }
+#p3 .pu .pin { position: absolute; }
+
+#p3 .twin { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+#p3 .tag-ok, #p3 .lbl.ok { background: var(--tag); }
+#p3 .lbl.red { background: var(--accent); }
+#p3 .twin .note { display: flex; align-items: flex-start; gap: 9px; padding: 8px 12px; font-size: 14.5px; line-height: 1.55; word-break: auto-phrase; line-break: strict; }
+#p3 .twin .note .lbl { margin-top: 2px; }
+
+/* ---- B / C ---- */
+#p3 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+#p3 .panel { background: #fff; border: 2px solid var(--ink); border-radius: 12px; padding: 10px 14px 12px; font-size: 14px; line-height: 1.6; word-break: auto-phrase; line-break: strict; }
+#p3 .panel .sec { margin-bottom: 4px; }
+#p3 .panel .lead { font-size: 14px; line-height: 1.55; margin-bottom: 8px; }
+#p3 .mini { position: relative; height: 150px; margin-bottom: 8px; }
+#p3 .mini .crop { position: absolute; top: 6px; height: 138px; border-radius: 10px; box-shadow: 3px 3px 0 var(--ink); }
+#p3 .mini .arrow { position: absolute; left: 108px; top: 64px; width: 32px; justify-content: center; }
+#p3 .mini .pin { position: absolute; }
+#p3 .popwrap p small.s { display: block; font-size: 13px; color: var(--sub); line-height: 1.4; margin-top: 3px; }
+#p3 .incog { border: 3px solid #1c1c1c; }
+#p3 .incog .pill { background: #1c1c1c; color: #fff; font-size: 12px; font-weight: 700; border-radius: 10px; padding: 1px 9px; line-height: 1.6; left: 6px; top: 6px; white-space: nowrap; }
+#p3 .incog .x { right: 9px; top: 6px; font-size: 18px; line-height: 1; color: var(--m-sub); font-weight: 700; }
+#p3 ul.ck { list-style: none; }
+#p3 ul.ck li { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; line-height: 1.5; margin-bottom: 3px; }
+#p3 .ic { width: 19px; height: 19px; border-radius: 50%; padding: 3px; color: #fff; flex: none; }
+#p3 .ic.ok { background: var(--tag); }
+#p3 .ic.ng { background: var(--accent); }
+
+#p3 .sub { display: flex; align-items: center; gap: 7px; font-weight: 700; color: var(--ink); font-size: 14.5px; margin: 7px 0 5px; }
+#p3 .popwrap { display: flex; gap: 12px; align-items: center; }
+#p3 .popwrap .crop { flex: none; width: 168px; height: 78px; border-radius: 10px; box-shadow: 3px 3px 0 var(--ink); }
+#p3 .popwrap p { font-size: 13.5px; line-height: 1.55; }
+#p3 .mf { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 4px; }
+#p3 .mf .c { border: 2px solid var(--ink); border-radius: 8px; padding: 0 8px; font-size: 13.5px; font-weight: 700; line-height: 1.55; color: var(--ink); white-space: nowrap; background: #fff; }
+#p3 .mf .c.go { background: var(--ink); color: #fff; }
+#p3 .mf .arrow svg { width: 14px; height: 14px; }
+#p3 .warn { display: flex; align-items: flex-start; gap: 8px; margin-top: 6px; font-size: 13.5px; line-height: 1.5; }
+#p3 .warn .lbl { margin-top: 1px; }
+
+/* ---- D: 入れないもの ---- */
+#p3 .ngbox { margin-top: 12px; }
+#p3 .ngwrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 18px; align-items: start; }
+#p3 .ngrow { display: flex; flex-wrap: wrap; gap: 5px 6px; margin: 4px 0 2px; }
+#p3 .ngrow span { border: 2px solid var(--accent); color: #a8391d; border-radius: 999px; padding: 0 9px 0 7px; font-size: 13.5px; font-weight: 700; line-height: 1.6; background: #fff7f3; white-space: nowrap; }
+#p3 .ngrow span::before { content: "×"; margin-right: 4px; font-weight: 700; }
+#p3 .ngr { border-left: 2px dashed var(--base-deep); padding-left: 16px; }
+#p3 .swap { display: flex; align-items: center; margin-bottom: 5px; font-size: 14px; }
+#p3 .swap .pair { display: flex; align-items: center; gap: 7px; }
+#p3 .swap .b { border: 2px solid var(--ink); border-radius: 8px; padding: 0 9px; font-weight: 700; line-height: 1.55; background: #fff; white-space: nowrap; }
+#p3 .swap .b.to { background: var(--ink); color: #fff; }
+#p3 .swap .arrow svg { width: 14px; height: 14px; }
+
+#p3 .last { margin-top: 12px; }
+#p3 .last .note { padding: 7px 12px; font-size: 14.5px; line-height: 1.55; }
+#p3 .last .r { display: flex; align-items: center; gap: 9px; padding: 2px 0; }

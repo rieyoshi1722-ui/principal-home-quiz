@@ -1,0 +1,47 @@
+/* 2枚目：プロンプト例 */
+/* コピー → 貼る → 書きかえて送信（1行） */
+#p2 .how { display: flex; align-items: center; gap: 8px; font-size: 14.5px; font-weight: 500; margin-bottom: 12px; }
+
+/* 1つのプロンプト = 左に番号とタイトル、右に大きな吹き出し */
+#p2 .list { display: flex; flex-direction: column; gap: 10px; }
+#p2 .row { display: grid; grid-template-columns: 122px 1fr; column-gap: 15px; align-items: center; }
+#p2 .who { display: flex; align-items: center; gap: 7px; }
+#p2 .ttl { font-size: 14.5px; font-weight: 700; line-height: 1.35; color: var(--ink); }
+
+#p2 .bubble {
+  position: relative; background: #fff; border: 2px solid var(--ink); border-radius: 20px;
+  padding: 7px 9px 7px 16px; min-height: 62px;
+  display: flex; align-items: center; gap: 13px;
+}
+/* 吹き出しのしっぽ（外側＝紺、内側＝白で縁取り） */
+#p2 .bubble::before, #p2 .bubble::after { content: ""; position: absolute; top: calc(50% - 9px); border-style: solid; border-color: transparent; }
+#p2 .bubble::before { left: -15px; border-width: 9px 15px 9px 0; border-right-color: var(--ink); }
+#p2 .bubble::after  { left: -11.5px; border-width: 8px 13px 8px 0; border-right-color: #fff; top: calc(50% - 8px); }
+
+#p2 .bubble p {
+  flex: 1; font-size: 14.5px; font-weight: 500; line-height: 1.7; color: var(--text);
+  word-break: auto-phrase; line-break: strict;
+}
+
+/* 右端の荷札 */
+#p2 .tag {
+  position: relative; flex: none; width: 114px; min-height: 40px; white-space: nowrap;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  background: var(--tag); color: #fff; font-size: 13.5px; font-weight: 700; line-height: 1.35;
+  padding: 6px 6px 6px 23px;
+  clip-path: polygon(13px 0, 100% 0, 100% 100%, 13px 100%, 0 50%);
+  border-radius: 0 6px 6px 0;
+}
+#p2 .tag::before { /* 荷札のひも穴 */
+  content: ""; position: absolute; left: 12px; top: calc(50% - 3px);
+  width: 6px; height: 6px; border-radius: 50%; background: #fff;
+}
+
+/* 答えがイマイチなら */
+#p2 .again { margin-top: 13px; padding-top: 9px; border-top: 2px dashed var(--ink); display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+#p2 .again h3 { font-size: 15.5px; line-height: 1.45; color: var(--ink); }
+#p2 .chip {
+  position: relative; background: #fff; border: 2px solid var(--ink); font-weight: 700; font-size: 15px;
+  border-radius: 16px 16px 4px 16px; padding: 2px 14px; white-space: nowrap; color: var(--ink);
+}
+#p2 .again .note-s { flex-basis: 100%; font-size: 14px; color: var(--sub); line-height: 1.5; }
